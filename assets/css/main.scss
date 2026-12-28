@@ -4,6 +4,8 @@ search: false
 
 @charset "utf-8";
 
+$intro-transition: none; // 서서히 나타나는 효과 끄기
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
@@ -15,3 +17,9 @@ body, h1, h2, h3, h4, h5, h6, button, input, select, textarea,
 body { word-break: keep-all; overflow-wrap: break-word; }
 .page__content { line-height: 1.8; }
 .page__content p, .page__content li { font-size: 1em; }
+
+/* 논문 정보 인용문은 작게 */
+.page__content blockquote { font-size: 0.85em; font-style: normal; line-height: 1.6; margin-left: 0; margin-right: 0; }
+
+/* 첫 화면 글 목록은 제목과 날짜만 */
+.entries-list .archive__item-excerpt { display: none; }
