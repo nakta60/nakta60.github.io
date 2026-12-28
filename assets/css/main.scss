@@ -1,0 +1,17 @@
+---
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* 한글 폰트와 읽기 편한 간격 */
+body, h1, h2, h3, h4, h5, h6, button, input, select, textarea,
+.page__meta, .archive__item-title, .greedy-nav, .toc, .author__content, .page__footer, table {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+}
+body { word-break: keep-all; overflow-wrap: break-word; }
+.page__content { line-height: 1.8; }
+.page__content p, .page__content li { font-size: 1em; }

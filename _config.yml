@@ -1,5 +1,43 @@
+# 블로그 기본 정보
 title: 논문 리뷰
 description: 읽은 논문을 쉽게 정리하는 블로그
-lang: ko
-theme: minima
+locale: ko-KR
 timezone: Asia/Seoul
+url: https://nakta60.github.io
+repository: nakta60/nakta60.github.io
+
+# 디자인
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: default   # air, contrast, dark, mint, sunrise 등으로 바꿀 수 있음
+search: true
+
+# 왼쪽 프로필
+author:
+  name: nakta60
+  avatar: https://github.com/nakta60.png
+  bio: 읽은 논문을 쉽게 정리합니다.
+  links:
+    - label: GitHub
+      icon: "fab fa-fw fa-github"
+      url: https://github.com/nakta60
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-sitemap
+
+date_format: "%Y년 %-m월 %-d일"
+
+# 모든 글에 자동으로 적용
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author_profile: true
+      show_date: true
+      toc: true
+      toc_label: 목차
+      toc_sticky: true
